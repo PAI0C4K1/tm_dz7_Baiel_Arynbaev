@@ -1,0 +1,91 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  font-family: "Playwrite NZ Basic", serif;
+  color: white;
+}
+
+body {
+  background-color: #444;
+}
+
+.container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.authForm {
+  width: 500px;
+  border-radius: 20px;
+  background-color: #282828;
+  padding: 20px 15px 30px;
+  box-shadow: 0 0 34px 15px rgba(255, 255, 255, 0.4);
+  text-shadow: 0 0 14px white;
+  text-align: center;
+}
+
+.regPole {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 15px 10px;
+  gap: 25px;
+  margin-bottom: 15px;
+}
+.regPole h2 {
+  text-transform: capitalize;
+}
+.regPole hr {
+  box-shadow: inset 0 0 6px 3px rgba(255, 255, 255, 0.4);
+}
+.regPole #email, .regPole .password {
+  height: 55px;
+  padding: 4px 8px;
+  outline: none;
+}
+.regPole #email::placeholder, .regPole .password::placeholder {
+  color: #ffffff;
+}
+.regPole #email {
+  font-size: 20px;
+}
+.regPole .password {
+  font-size: 17px;
+}
+
+#email, .password {
+  background-color: #282828;
+  border-radius: 16px;
+  border: none;
+  box-shadow: inset 0 3px 6px 3px rgba(255, 255, 255, 0.4);
+}
+
+.signIn, .signUp {
+  background-color: #282828;
+  border-radius: 16px;
+  border: none;
+  box-shadow: inset 0 3px 6px 3px rgba(255, 255, 255, 0.3);
+}
+
+.selectBtn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  justify-content: space-around;
+}
+
+.signIn, .signUp {
+  width: 45%;
+  text-transform: capitalize;
+  font-size: 20px;
+  padding: 5px 0 7px;
+}
+
+.changeRegType {
+  text-decoration: underline;
+}/*# sourceMappingURL=style.css.map */
